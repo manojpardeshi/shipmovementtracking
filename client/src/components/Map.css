@@ -1,0 +1,43 @@
+.map-container-leaf {
+  width: 100%;
+  height: 600px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.tooltip-content {
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.popup-content {
+  min-width: 200px;
+  font-size: 13px;
+}
+
+.popup-content h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.popup-content p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.popup-content button {
+  background-color: #4ECDC4;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.popup-content button:hover {
+  background-color: #45B7B0;
+}
